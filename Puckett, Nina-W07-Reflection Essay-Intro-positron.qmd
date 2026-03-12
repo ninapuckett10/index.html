@@ -1,0 +1,201 @@
+---
+title: "W07-Reflection Essay-Introduction to Positron"
+author: "Nina Puckett"
+date: '`r format(Sys.time())`'
+format: 
+  html: 
+    theme:
+      light: cosmo
+      dark: darkly
+    toc: true
+    toc-depth: 4
+    toc-expand: 2
+    number-sections: true
+    self-contained: true
+    code-fold: true
+    code-tools: true
+    code-overflow: wrap
+    smooth-scroll: true
+    link-external-newwindow: true
+    code-link: true
+    embed-resources: true
+editor: visual
+execute: 
+  echo: false
+  warning: false
+  message: false
+  freeze: auto
+---
+
+## Overview {#sec-overview}
+
+This report documents my experience installing **Positron**, comparing it to **RStudio**, exploring AI features in Positron, and publishing the final report to **GitHub Pages**.
+
+-   **Name:** Nina Puckett
+
+-   **GitHub Username:** `ninapuckett10`
+
+-   **GitHub Repo URL:** `https://github.com/ninapuckett10/[REPO-NAME]`
+
+-   **GitHub Pages URL:** `https://ninapuckett10.github.io/[REPO-NAME]/`
+
+::: callout-note
+Replace **`[REPO-NAME]`** with your repository name.
+:::
+
+## 1) Download and install Positron (what I did) {#sec-install}
+
+I downloaded Positron from the official Positron download page and installed it using the standard installer for my operating system.
+
+### Notes I learned during setup (prereqs)
+
+-   Positron supports **Python (3.9–3.13)** and expects an **IPython kernel** for Python sessions.
+
+-   For R, Positron expects **R 4.2+** installed (and recommends tools like *rig* if you want multiple R versions).
+
+-   On Windows, Positron notes a dependency on the **latest Visual C++ Redistributable**.
+
+-   As I watched the Step 1 and Step 3 videos, I followed along by opening projects/folders, running code, viewing variables/data, and trying the “explore → analyze → report” workflow inside Positron.
+
+::: callout-tip
+A practical workflow in Positron is to keep a **project folder** open and use the **Data Explorer** while iterating between code + outputs.
+:::
+
+> **Blockquote reflection:** Positron felt more like a modern “all-in-one” IDE, while still staying friendly for R users.
+
+## 2) What I like about Positron compared with RStudio {#sec-compare}
+
+Based on what I learned from Step 1 and Step 3, here’s what I like more in Positron:
+
+1.  **Better multi-language workflow**\
+    Positron treats Python as first-class alongside R, which is useful when projects mix both languages.
+
+2.  **Data Explorer + modern IDE feel**\
+    Positron emphasizes an integrated Data Explorer for data frames and common data files (CSV/Parquet), and it supports a wide extension ecosystem.
+
+3.  **Multiple R versions / sessions**\
+    Positron highlights easier access to multiple R versions and multiple concurrent R sessions, which is a big deal for reproducibility and testing.
+
+4.  **AI assistant integration**\
+    Positron includes an integrated AI assistant designed to work with your active R/Python sessions.
+
+Also, the Posit team explicitly says **RStudio is not going away**, but Positron is in a faster feature-growth phase while RStudio focuses more on stability/bug fixes.
+
+### One tradeoff vs RStudio
+
+Some RStudio features aren’t in Positron (yet), like notebook-style inline output in Quarto documents and some dedicated “special task” panes (profiling, add-ins, etc.).
+
+::: callout-warning
+Because Positron is newer, some “longtime RStudio conveniences” may be missing or implemented differently.
+:::
+
+## 3) Step 4: Ways to use AI inside Positron (free vs not free) {#sec-ai}
+
+Positron’s built-in AI is centered around **Positron Assistant**. The main ways to use AI in Positron are:
+
+-   **Chat pane:** a dedicated AI chat area for coding help, troubleshooting, and planning
+
+-   **Inline chat:** in-context help inside your editor/notebook/terminal while you’re working
+
+-   **Code completions:** inline suggestions as you type (similar to autocomplete, but AI-powered)
+
+### Free vs not free (important detail)
+
+Positron describes its AI tools as **BYO-key**: you connect Positron to an external model provider (examples include Anthropic, AWS Bedrock, GitHub Copilot, OpenAI) and you pay the provider (if your plan isn’t free).
+
+::: callout-important
+So, Positron itself doesn’t generally “bundle unlimited AI for free”—the cost depends on which provider you connect and what plan you have.
+:::
+
+## 4) Which AI tools I installed or set up (and what I found beneficial) {#sec-tools}
+
+### GitHub Copilot
+
+-   **What it helps with:** fast inline code completions, boilerplate, small refactors, and “write the next few lines.”
+
+-   **What I found beneficial:** It speeds up repetitive work (e.g., data cleaning patterns, ggplot scaffolding, pandas pipelines), especially when I already know what I want.
+
+#### Quick comparison table {#tbl-ai-compare}
+
+I occasionally use OpenAI, like ChatGPT, on a daily basis but haven't connected it to Positron. Therefore, I decided to do a quick comparison between GitHub Copilot and Chat models to see which one would be more beneficial.
+
+| Tool | Best for | My takeaway |
+|------------------------|------------------------|------------------------|
+| GitHub Copilot | Inline completion + boilerplate | Great for speed; review suggestions carefully |
+| Chat model (Claude/OpenAI/etc.) | Debugging + explanations + planning | Strong for “why did this break?” moments |
+
+: Comparison of AI options in Positron {#tbl-ai-compare}
+
+## 5) GitHub Copilot Education: apply + screenshot requirement {#sec-copilot}
+
+I applied for the **GitHub Education** program to access GitHub Copilot under the education benefit (when eligible). This can be a strong option because it reduces cost barriers for students.
+
+### Screenshot requirement
+
+**Insert your screenshot here showing acceptance into the education program:**
+
+::: callout-note
+Make sure the image file `copilot-education-accepted.png` is in the same folder as this `.qmd` file (or update the path).
+:::
+
+### Helpful or distracting? (my experience)
+
+**Helpful when:**
+
+-   I’m writing repetitive code (imports, function scaffolds, plotting templates).
+
+-   I want quick suggestions for “obvious next steps.”
+
+-   I use it like a smart autocomplete, then **review everything** before running.
+
+**Distracting when:**
+
+-   Suggestions are confidently wrong or don’t match my coding style.
+
+-   I start “chasing suggestions” instead of thinking through my own approach.
+
+-   It tempts me to accept code I don’t fully understand.
+
+::: callout-tip
+My takeaway: Copilot is most helpful when I treat it as a **draft generator** and stay strict about reviewing, testing, and understanding the code before accepting it.
+:::
+
+## 6) Publish this report to GitHub Pages (and provide the GitHub Pages URL) {#sec-pages}
+
+### Key idea:
+
+A **GitHub repo URL** is where your source files live.
+
+A **GitHub Pages URL** is the published website hosting the rendered HTML from a QMD file.
+
+::: callout-note
+See Section \@sec-overview for where to place your final links.
+:::
+
+### Recommended ways to publish
+
+Quarto supports GitHub Pages publishing in more than one way:
+
+-   **Command-based approach:** publish directly to the `gh-pages` branch.
+
+-   **CI approach:** use a GitHub Action to render and publish on push.
+
+### What I did (fill in your exact steps)
+
+1.  Created a GitHub repo:
+
+2.  Added my `.qmd` report file and committed it.
+
+3.  Published to GitHub Pages using Quarto GitHub Pages publishing (either command-based or CI workflow).
+
+4.  Verified Pages settings in the repo (Pages enabled, correct source selected).
+
+### Final URLs (required)
+
+-   **GitHub Repo URL:**
+
+-   **GitHub Pages URL:**
+
+::: callout-important
+Remember: the **repo** and **Pages site** are different URLs. The repo hosts files; Pages hosts the rendered website.
+:::
